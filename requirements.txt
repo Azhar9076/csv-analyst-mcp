@@ -1,0 +1,2 @@
+pandas
+MCP[cli]==2.3.0

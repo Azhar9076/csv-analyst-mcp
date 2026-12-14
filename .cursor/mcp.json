@@ -1,0 +1,15 @@
+
+{
+    "mcpServers": {
+      "csv-analyst": {
+        "command": "E:\\mcp_course\\csv_analyst_mcp\\venv\\Scripts\\python.exe",
+        "args": [
+          "E:\\mcp_course\\csv_analyst_mcp\\server.py"
+        ],
+        "env": {
+          "PYTHONUNBUFFERED": "1"
+        }
+      }
+    }
+  }
+  
